@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Instagram X",
+    "slug": "instagram-x",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "package": "com.instagramx.social",
+      "versionCode": 1,
+      "permissions": [
+        "CAMERA",
+        "READ_MEDIA_IMAGES",
+        "READ_MEDIA_VIDEO"
+      ]
+    },
+    "plugins": [
+      "expo-sqlite",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "O Instagram X precisa acessar suas fotos para criar publicações.",
+          "cameraPermission": "O Instagram X precisa acessar a câmera para criar conteúdo."
+        }
+      ]
+    ]
+  }
+}
